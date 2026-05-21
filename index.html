@@ -1,0 +1,95 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Diario Visual</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🌙 Mi Diario Visual</h1>
+    <p>Un espacio personal para emociones, pensamientos y reflexiones</p>
+  </header>
+
+  <main>
+
+    <!-- Crear publicación -->
+    <section class="card">
+      <h2>✍️ Nueva reflexión</h2>
+
+      <input type="text" id="title" placeholder="Título de tu reflexión">
+
+      <textarea id="reflection" placeholder="¿Cómo te sientes hoy?"></textarea>
+
+      <select id="mood">
+        <option value="😊 Feliz">😊 Feliz</option>
+        <option value="😔 Triste">😔 Triste</option>
+        <option value="😌 Tranquilo">😌 Tranquilo</option>
+        <option value="😤 Estresado">😤 Estresado</option>
+        <option value="🔥 Motivado">🔥 Motivado</option>
+      </select>
+
+      <label class="upload">
+        📷 Subir imagen
+        <input type="file" id="imageInput" accept="image/*">
+      </label>
+
+      <label class="upload">
+        🎥 Subir vídeo
+        <input type="file" id="videoInput" accept="video/*">
+      </label>
+
+      <div class="privacy">
+        <label>
+          <input type="checkbox" id="privatePost">
+          🔒 Publicación privada
+        </label>
+      </div>
+
+      <button id="publishBtn">Publicar</button>
+    </section>
+
+    <!-- Frase motivadora -->
+    <section class="card phrase-card">
+      <h2>✨ Frase del día</h2>
+      <p id="motivationalPhrase"></p>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="card">
+      <h2>📊 Estadísticas emocionales</h2>
+
+      <div class="stats">
+        <div class="stat-box">
+          <span id="totalPosts">0</span>
+          <p>Publicaciones</p>
+        </div>
+
+        <div class="stat-box">
+          <span id="favoriteMood">😊</span>
+          <p>Estado más frecuente</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calendario emocional -->
+    <section class="card">
+      <h2>📅 Calendario emocional</h2>
+      <div id="calendarMood"></div>
+    </section>
+
+    <!-- Publicaciones -->
+    <section>
+      <h2 class="feed-title">📖 Mis publicaciones</h2>
+      <div id="postsContainer"></div>
+    </section>
+
+  </main>
+
+  <script src="Script.js"></script>
+</body>
+</html>
